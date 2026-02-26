@@ -1,0 +1,50 @@
+# ── Trained models ────────────────────────────────────────────────────────────
+models/
+*.pkl
+*.joblib
+
+# ── Generated / synthetic data ────────────────────────────────────────────────
+data/historical_deliveries.json
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+wheels/
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── IDE / OS ──────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ── Logs & temp ───────────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+uvicorn.log
+
+# ── Secrets / env files ───────────────────────────────────────────────────────
+.env
+.env.*
+secrets.json
